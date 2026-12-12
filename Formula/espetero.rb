@@ -6,8 +6,8 @@
 class Espetero < Formula
   desc "Fast LLM inference for Apple silicon with OpenAI and Anthropic APIs"
   homepage "https://github.com/JarJarFran/espetero"
-  url "https://github.com/JarJarFran/espetero/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "53a0100b8bd3af134cacb6acbfc6185b1e2e30b82ab8a5e8f26217fbab667ef8"
+  url "https://github.com/JarJarFran/espetero/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "4ff04fbe5d02b8abc06d878c1ccfa09ee15d2f4dda142aaad2c323dbdf64df22"
   license all_of: ["MIT", "Apache-2.0"] # Apache-2.0: src/engine/clef.{h,cpp}
 
   depends_on arch: :arm64
